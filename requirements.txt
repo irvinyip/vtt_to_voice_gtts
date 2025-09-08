@@ -1,0 +1,4 @@
+gtts>=2.5.4
+pydub>=0.25.1
+webvtt-py>=0.5.1
+audioop-lts>=0.1.0
